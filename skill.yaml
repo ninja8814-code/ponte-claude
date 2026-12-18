@@ -1,0 +1,5 @@
+name: "ponte_claude"
+title: "Ponte Muse e Claude"
+description: "Trabalha com o Claude como ajudante tecnico: Muse gera tarefa em JSON, a pessoa cola no Claude, Claude devolve resultado JSON com evidencias, Muse confere contra o criterio de pronto, maximo 3 idas e voltas, sem dados sensiveis."
+category: "Work and knowledge"
+include_in_prompt: true
